@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:02:50Z",
+  "generated_at": "2026-11-29T00:05:31Z",
   "min_client": "0.1.0",
   "backends": [
     {
@@ -898,8 +898,8 @@
         ]
       },
       "index_stale": {
-        "latest_attempted": "0.2.2",
-        "tag": "v0.2.2",
+        "latest_attempted": "0.3.0",
+        "tag": "v0.3.0",
         "error": "manifest declares `id = \"app.super-voice.whisper\"` but the registry entry declares \"app.super-stt.whisper\"",
         "since": "2026-11-12T00:05:12Z"
       },
